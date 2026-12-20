@@ -1,0 +1,4 @@
+node_modules/
+
+# Senhas do bot. Nunca suba para o GitHub.
+.env

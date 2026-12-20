@@ -1,0 +1,19 @@
+{
+  "name": "bot-figurinhas",
+  "version": "2.0.0",
+  "description": "Bot de WhatsApp que transforma fotos, GIFs e vídeos em figurinhas, pela API oficial",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20.12" },
+  "dependencies": {
+    "cloudflared": "0.9.0",
+    "express": "5.3.0",
+    "ffmpeg-static": "5.3.0",
+    "node-webpmux": "3.2.1",
+    "sharp": "0.35.6"
+  }
+}
